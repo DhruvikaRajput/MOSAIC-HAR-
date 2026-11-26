@@ -1,0 +1,861 @@
+{
+  "audit_status": "passed",
+  "elapsed_sec": 92.54,
+  "dataset_root": "D:\\Documents\\har2\\data\\opportunity++\\Opportunity++",
+  "file_counts_by_extension": {
+    ".txt": 27,
+    ".csv": 24,
+    ".avi": 24,
+    ".srt": 168
+  },
+  "total_files": 243,
+  "sensor_files_parsed": 24,
+  "corrupted_files": [],
+  "total_size_mb": 3276.37,
+  "total_rows": 869387,
+  "total_columns": 250,
+  "sensor_channels_count": 242,
+  "annotation_columns_count": 7,
+  "participants": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "overall_missing_pct": 3.97,
+  "total_missing_sensor_cells": 8380350,
+  "primary_target": "Locomotion",
+  "activity_distribution": {
+    "Locomotion": [
+      {
+        "label_id": 1,
+        "label_name": "Stand",
+        "count": 345397,
+        "percentage": 39.73
+      },
+      {
+        "label_id": 2,
+        "label_name": "Walk",
+        "count": 199213,
+        "percentage": 22.91
+      },
+      {
+        "label_id": 0,
+        "label_name": "Null / Unlabeled",
+        "count": 162530,
+        "percentage": 18.69
+      },
+      {
+        "label_id": 4,
+        "label_name": "Sit",
+        "count": 136852,
+        "percentage": 15.74
+      },
+      {
+        "label_id": 5,
+        "label_name": "Lie",
+        "count": 25395,
+        "percentage": 2.92
+      }
+    ],
+    "HL_Activity": [
+      {
+        "label_id": 0,
+        "label_name": "Null / Unlabeled",
+        "count": 338809,
+        "percentage": 38.97
+      },
+      {
+        "label_id": 105,
+        "label_name": "Sandwich time",
+        "count": 174278,
+        "percentage": 20.05
+      },
+      {
+        "label_id": 103,
+        "label_name": "Early morning",
+        "count": 138449,
+        "percentage": 15.92
+      },
+      {
+        "label_id": 102,
+        "label_name": "Coffee time",
+        "count": 88113,
+        "percentage": 10.14
+      },
+      {
+        "label_id": 104,
+        "label_name": "Cleanup",
+        "count": 85797,
+        "percentage": 9.87
+      },
+      {
+        "label_id": 101,
+        "label_name": "Relaxing",
+        "count": 43941,
+        "percentage": 5.05
+      }
+    ],
+    "ML_Both_Arms": [
+      {
+        "label_id": 0,
+        "label_name": "Null / Unlabeled",
+        "count": 628366,
+        "percentage": 72.28
+      },
+      {
+        "label_id": 407521,
+        "label_name": "Drink from Cup",
+        "count": 53463,
+        "percentage": 6.15
+      },
+      {
+        "label_id": 406520,
+        "label_name": "Open Fridge",
+        "count": 17778,
+        "percentage": 2.04
+      },
+      {
+        "label_id": 408512,
+        "label_name": "Clean Table",
+        "count": 16233,
+        "percentage": 1.87
+      },
+      {
+        "label_id": 404520,
+        "label_name": "Close Fridge",
+        "count": 16120,
+        "percentage": 1.85
+      },
+      {
+        "label_id": 406517,
+        "label_name": "Open Door 2",
+        "count": 14675,
+        "percentage": 1.69
+      },
+      {
+        "label_id": 406516,
+        "label_name": "Open Door 1",
+        "count": 14248,
+        "percentage": 1.64
+      },
+      {
+        "label_id": 404517,
+        "label_name": "Close Door 2",
+        "count": 13878,
+        "percentage": 1.6
+      },
+      {
+        "label_id": 404516,
+        "label_name": "Close Door 1",
+        "count": 13383,
+        "percentage": 1.54
+      },
+      {
+        "label_id": 406505,
+        "label_name": "Open Dishwasher",
+        "count": 11493,
+        "percentage": 1.32
+      },
+      {
+        "label_id": 405506,
+        "label_name": "Toggle Switch",
+        "count": 10979,
+        "percentage": 1.26
+      },
+      {
+        "label_id": 404505,
+        "label_name": "Close Dishwasher",
+        "count": 10653,
+        "percentage": 1.23
+      },
+      {
+        "label_id": 406508,
+        "label_name": "Open Drawer 3",
+        "count": 9466,
+        "percentage": 1.09
+      },
+      {
+        "label_id": 404508,
+        "label_name": "Close Drawer 3",
+        "count": 9286,
+        "percentage": 1.07
+      },
+      {
+        "label_id": 406519,
+        "label_name": "Open Drawer 1",
+        "count": 8156,
+        "percentage": 0.94
+      },
+      {
+        "label_id": 406511,
+        "label_name": "Open Drawer 2",
+        "count": 7597,
+        "percentage": 0.87
+      },
+      {
+        "label_id": 404519,
+        "label_name": "Close Drawer 1",
+        "count": 6852,
+        "percentage": 0.79
+      },
+      {
+        "label_id": 404511,
+        "label_name": "Close Drawer 2",
+        "count": 6761,
+        "percentage": 0.78
+      }
+    ]
+  },
+  "top_missing_channels": [
+    {
+      "name": "Accelerometer RH accX",
+      "category": "Body Accelerometer",
+      "missing_pct": 46.42
+    },
+    {
+      "name": "Accelerometer RH accY",
+      "category": "Body Accelerometer",
+      "missing_pct": 46.42
+    },
+    {
+      "name": "Accelerometer RH accZ",
+      "category": "Body Accelerometer",
+      "missing_pct": 46.42
+    },
+    {
+      "name": "Accelerometer LH accX",
+      "category": "Body Accelerometer",
+      "missing_pct": 16.62
+    },
+    {
+      "name": "Accelerometer LH accY",
+      "category": "Body Accelerometer",
+      "missing_pct": 16.62
+    },
+    {
+      "name": "Accelerometer LH accZ",
+      "category": "Body Accelerometer",
+      "missing_pct": 16.62
+    },
+    {
+      "name": "Accelerometer RWR accX",
+      "category": "Body Accelerometer",
+      "missing_pct": 9.86
+    },
+    {
+      "name": "Accelerometer RWR accY",
+      "category": "Body Accelerometer",
+      "missing_pct": 9.86
+    },
+    {
+      "name": "Accelerometer RWR accZ",
+      "category": "Body Accelerometer",
+      "missing_pct": 9.86
+    },
+    {
+      "name": "Accelerometer RKN_ accX",
+      "category": "Body Accelerometer",
+      "missing_pct": 9.09
+    },
+    {
+      "name": "Accelerometer RKN_ accY",
+      "category": "Body Accelerometer",
+      "missing_pct": 9.09
+    },
+    {
+      "name": "Accelerometer RKN_ accZ",
+      "category": "Body Accelerometer",
+      "missing_pct": 9.09
+    },
+    {
+      "name": "Accelerometer SALAMI accX",
+      "category": "Object Sensor",
+      "missing_pct": 7.66
+    },
+    {
+      "name": "Accelerometer SALAMI accY",
+      "category": "Object Sensor",
+      "missing_pct": 7.66
+    },
+    {
+      "name": "Accelerometer SALAMI accZ",
+      "category": "Object Sensor",
+      "missing_pct": 7.66
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "S1-ADL1",
+      "participant": "S1",
+      "session_type": "ADL",
+      "rows": 51116,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 393684,
+      "missing_sensor_pct": 3.17,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 49.4
+    },
+    {
+      "session_id": "S1-ADL2",
+      "participant": "S1",
+      "session_type": "ADL",
+      "rows": 32224,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 321018,
+      "missing_sensor_pct": 4.1,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 31.24
+    },
+    {
+      "session_id": "S1-ADL3",
+      "participant": "S1",
+      "session_type": "ADL",
+      "rows": 33273,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 300612,
+      "missing_sensor_pct": 3.72,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 32.33
+    },
+    {
+      "session_id": "S1-ADL4",
+      "participant": "S1",
+      "session_type": "ADL",
+      "rows": 32955,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 723663,
+      "missing_sensor_pct": 9.04,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 32.66
+    },
+    {
+      "session_id": "S1-ADL5",
+      "participant": "S1",
+      "session_type": "ADL",
+      "rows": 30127,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 257804,
+      "missing_sensor_pct": 3.52,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 29.31
+    },
+    {
+      "session_id": "S1-Drill",
+      "participant": "S1",
+      "session_type": "Drill",
+      "rows": 54966,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 389484,
+      "missing_sensor_pct": 2.92,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit"
+      ],
+      "hl_activity_labels": [],
+      "file_size_mb": 53.71
+    },
+    {
+      "session_id": "S2-ADL1",
+      "participant": "S2",
+      "session_type": "ADL",
+      "rows": 42797,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 946883,
+      "missing_sensor_pct": 9.1,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 41.17
+    },
+    {
+      "session_id": "S2-ADL2",
+      "participant": "S2",
+      "session_type": "ADL",
+      "rows": 30182,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 81661,
+      "missing_sensor_pct": 1.11,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 29.29
+    },
+    {
+      "session_id": "S2-ADL3",
+      "participant": "S2",
+      "session_type": "ADL",
+      "rows": 34232,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 89910,
+      "missing_sensor_pct": 1.08,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 33.2
+    },
+    {
+      "session_id": "S2-ADL4",
+      "participant": "S2",
+      "session_type": "ADL",
+      "rows": 32748,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 59584,
+      "missing_sensor_pct": 0.75,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 31.59
+    },
+    {
+      "session_id": "S2-ADL5",
+      "participant": "S2",
+      "session_type": "ADL",
+      "rows": 31826,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 254840,
+      "missing_sensor_pct": 3.3,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 30.9
+    },
+    {
+      "session_id": "S2-Drill",
+      "participant": "S2",
+      "session_type": "Drill",
+      "rows": 53398,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 281792,
+      "missing_sensor_pct": 2.17,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit"
+      ],
+      "hl_activity_labels": [],
+      "file_size_mb": 51.86
+    },
+    {
+      "session_id": "S3-ADL1",
+      "participant": "S3",
+      "session_type": "ADL",
+      "rows": 37223,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 349101,
+      "missing_sensor_pct": 3.86,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 36.06
+    },
+    {
+      "session_id": "S3-ADL2",
+      "participant": "S3",
+      "session_type": "ADL",
+      "rows": 27825,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 171867,
+      "missing_sensor_pct": 2.54,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 27.02
+    },
+    {
+      "session_id": "S3-ADL3",
+      "participant": "S3",
+      "session_type": "ADL",
+      "rows": 26717,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 199425,
+      "missing_sensor_pct": 3.07,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 25.96
+    },
+    {
+      "session_id": "S3-ADL4",
+      "participant": "S3",
+      "session_type": "ADL",
+      "rows": 27681,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 274301,
+      "missing_sensor_pct": 4.08,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 26.68
+    },
+    {
+      "session_id": "S3-ADL5",
+      "participant": "S3",
+      "session_type": "ADL",
+      "rows": 26495,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 148618,
+      "missing_sensor_pct": 2.31,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 25.8
+    },
+    {
+      "session_id": "S3-Drill",
+      "participant": "S3",
+      "session_type": "Drill",
+      "rows": 70928,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 222591,
+      "missing_sensor_pct": 1.29,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit"
+      ],
+      "hl_activity_labels": [],
+      "file_size_mb": 68.78
+    },
+    {
+      "session_id": "S4-ADL1",
+      "participant": "S4",
+      "session_type": "ADL",
+      "rows": 41588,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 479906,
+      "missing_sensor_pct": 4.75,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 40.18
+    },
+    {
+      "session_id": "S4-ADL2",
+      "participant": "S4",
+      "session_type": "ADL",
+      "rows": 27737,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 83880,
+      "missing_sensor_pct": 1.24,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 26.96
+    },
+    {
+      "session_id": "S4-ADL3",
+      "participant": "S4",
+      "session_type": "ADL",
+      "rows": 25132,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 571648,
+      "missing_sensor_pct": 9.36,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 25.04
+    },
+    {
+      "session_id": "S4-ADL4",
+      "participant": "S4",
+      "session_type": "ADL",
+      "rows": 22230,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 329750,
+      "missing_sensor_pct": 6.1,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 21.61
+    },
+    {
+      "session_id": "S4-ADL5",
+      "participant": "S4",
+      "session_type": "ADL",
+      "rows": 30527,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 285657,
+      "missing_sensor_pct": 3.85,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "hl_activity_labels": [
+        "Relaxing",
+        "Coffee time",
+        "Early morning",
+        "Cleanup",
+        "Sandwich time"
+      ],
+      "file_size_mb": 29.67
+    },
+    {
+      "session_id": "S4-Drill",
+      "participant": "S4",
+      "session_type": "Drill",
+      "rows": 45460,
+      "sensor_columns": 243,
+      "annotation_columns": 7,
+      "column_schema_valid": true,
+      "missing_sensor_cells": 1162671,
+      "missing_sensor_pct": 10.52,
+      "locomotion_labels": [
+        "Stand",
+        "Walk",
+        "Sit"
+      ],
+      "hl_activity_labels": [],
+      "file_size_mb": 44.02
+    }
+  ]
+}

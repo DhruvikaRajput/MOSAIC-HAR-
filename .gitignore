@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Machine learning artifacts and caches
+backend/saved_models/*
+!backend/saved_models/.gitkeep
+*.joblib
+*.pkl
+*.npz
+*.h5
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dataset files (NEVER commit OPPORTUNITY++ raw data or large exports)
+data/
+dataset/*
+!dataset/.gitkeep
+*.avi
+*.csv
+*.srt
+*_sensors_data.txt
+exports/
+tmp/
+
+data/

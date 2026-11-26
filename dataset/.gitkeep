@@ -1,0 +1,2 @@
+# Place the OPPORTUNITY++ dataset directory here if not using data/opportunity++/Opportunity++
+# and set DATASET_DIR=../dataset/Opportunity++ in backend/.env.

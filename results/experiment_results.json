@@ -1,0 +1,419 @@
+{
+  "experiment_config": {
+    "target": "Locomotion",
+    "split_strategy": "subject_holdout (Train: S1, S2, S3; Test: S4)",
+    "window_size": 60,
+    "overlap": 0.5,
+    "max_windows_per_session": 90,
+    "total_windows": 2160,
+    "train_windows": 1620,
+    "test_windows": 540,
+    "num_sensor_channels": 18,
+    "num_engineered_features": 144,
+    "random_seed": 42,
+    "natural_missing_pct_in_channels": 1.89,
+    "leakage_prevention": [
+      "Excluded MILLISEC, participant, session_id, and all 7 annotation columns from predictors.",
+      "Split strictly by participant (S1-S3 vs S4) before window preprocessing.",
+      "Imputers and StandardScaler fitted exclusively on training windows."
+    ]
+  },
+  "model_comparison": [
+    {
+      "algorithm": "decision_tree",
+      "display_name": "Decision Tree",
+      "status": "completed",
+      "train_windows_used": 1620,
+      "test_windows": 540,
+      "training_subset_note": "full training split",
+      "training_duration_sec": 0.336,
+      "accuracy": 0.8537,
+      "macro_precision": 0.8723,
+      "macro_recall": 0.6966,
+      "macro_f1": 0.6672,
+      "weighted_f1": 0.8374,
+      "labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "confusion_matrix": [
+        [
+          235,
+          28,
+          14,
+          0
+        ],
+        [
+          7,
+          121,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          104,
+          0
+        ],
+        [
+          1,
+          0,
+          24,
+          1
+        ]
+      ],
+      "classification_report": {
+        "Stand": {
+          "precision": 0.9552845528455285,
+          "recall": 0.8483754512635379,
+          "f1-score": 0.8986615678776291,
+          "support": 277.0
+        },
+        "Walk": {
+          "precision": 0.8013245033112583,
+          "recall": 0.9453125,
+          "f1-score": 0.8673835125448028,
+          "support": 128.0
+        },
+        "Sit": {
+          "precision": 0.7323943661971831,
+          "recall": 0.9541284403669725,
+          "f1-score": 0.8286852589641435,
+          "support": 109.0
+        },
+        "Lie": {
+          "precision": 1.0,
+          "recall": 0.038461538461538464,
+          "f1-score": 0.07407407407407407,
+          "support": 26.0
+        },
+        "accuracy": 0.8537037037037037,
+        "macro avg": {
+          "precision": 0.8722508555884925,
+          "recall": 0.6965694825230122,
+          "f1-score": 0.6672011033651624,
+          "support": 540.0
+        },
+        "weighted avg": {
+          "precision": 0.8759524879213804,
+          "recall": 0.8537037037037037,
+          "f1-score": 0.8374203019645474,
+          "support": 540.0
+        }
+      }
+    },
+    {
+      "algorithm": "random_forest",
+      "display_name": "Random Forest (50 trees)",
+      "status": "completed",
+      "train_windows_used": 1620,
+      "test_windows": 540,
+      "training_subset_note": "full training split",
+      "training_duration_sec": 1.201,
+      "accuracy": 0.8944,
+      "macro_precision": 0.911,
+      "macro_recall": 0.9203,
+      "macro_f1": 0.9139,
+      "weighted_f1": 0.8955,
+      "labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "confusion_matrix": [
+        [
+          238,
+          32,
+          7,
+          0
+        ],
+        [
+          12,
+          116,
+          0,
+          0
+        ],
+        [
+          4,
+          1,
+          104,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          25
+        ]
+      ],
+      "classification_report": {
+        "Stand": {
+          "precision": 0.937007874015748,
+          "recall": 0.8592057761732852,
+          "f1-score": 0.896421845574388,
+          "support": 277.0
+        },
+        "Walk": {
+          "precision": 0.7785234899328859,
+          "recall": 0.90625,
+          "f1-score": 0.8375451263537906,
+          "support": 128.0
+        },
+        "Sit": {
+          "precision": 0.9285714285714286,
+          "recall": 0.9541284403669725,
+          "f1-score": 0.9411764705882353,
+          "support": 109.0
+        },
+        "Lie": {
+          "precision": 1.0,
+          "recall": 0.9615384615384616,
+          "f1-score": 0.9803921568627451,
+          "support": 26.0
+        },
+        "accuracy": 0.8944444444444445,
+        "macro avg": {
+          "precision": 0.9110256981300155,
+          "recall": 0.9202806695196799,
+          "f1-score": 0.9138838998447898,
+          "support": 540.0
+        },
+        "weighted avg": {
+          "precision": 0.9007712472741802,
+          "recall": 0.8944444444444445,
+          "f1-score": 0.8955427014258143,
+          "support": 540.0
+        }
+      }
+    },
+    {
+      "algorithm": "knn",
+      "display_name": "K-Nearest Neighbors (k=5)",
+      "status": "completed",
+      "train_windows_used": 1620,
+      "test_windows": 540,
+      "training_subset_note": "full training split",
+      "training_duration_sec": 0.258,
+      "accuracy": 0.8556,
+      "macro_precision": 0.8814,
+      "macro_recall": 0.9003,
+      "macro_f1": 0.8812,
+      "weighted_f1": 0.8577,
+      "labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "confusion_matrix": [
+        [
+          211,
+          53,
+          13,
+          0
+        ],
+        [
+          5,
+          122,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          105,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          24
+        ]
+      ],
+      "classification_report": {
+        "Stand": {
+          "precision": 0.9723502304147466,
+          "recall": 0.7617328519855595,
+          "f1-score": 0.854251012145749,
+          "support": 277.0
+        },
+        "Walk": {
+          "precision": 0.6853932584269663,
+          "recall": 0.953125,
+          "f1-score": 0.7973856209150327,
+          "support": 128.0
+        },
+        "Sit": {
+          "precision": 0.8677685950413223,
+          "recall": 0.963302752293578,
+          "f1-score": 0.9130434782608695,
+          "support": 109.0
+        },
+        "Lie": {
+          "precision": 1.0,
+          "recall": 0.9230769230769231,
+          "f1-score": 0.96,
+          "support": 26.0
+        },
+        "accuracy": 0.8555555555555555,
+        "macro avg": {
+          "precision": 0.8813780209707588,
+          "recall": 0.9003093818390151,
+          "f1-score": 0.8811700278304128,
+          "support": 540.0
+        },
+        "weighted avg": {
+          "precision": 0.8845520884500753,
+          "recall": 0.8555555555555555,
+          "f1-score": 0.8577307943924656,
+          "support": 540.0
+        }
+      }
+    },
+    {
+      "algorithm": "linear_svm",
+      "display_name": "Linear SVM (C=1.0)",
+      "status": "completed",
+      "train_windows_used": 1200,
+      "test_windows": 540,
+      "training_subset_note": "1200-window reproducible subset (seed=42)",
+      "training_duration_sec": 0.855,
+      "accuracy": 0.913,
+      "macro_precision": 0.9259,
+      "macro_recall": 0.9352,
+      "macro_f1": 0.9289,
+      "weighted_f1": 0.9138,
+      "labels": [
+        "Stand",
+        "Walk",
+        "Sit",
+        "Lie"
+      ],
+      "confusion_matrix": [
+        [
+          243,
+          29,
+          5,
+          0
+        ],
+        [
+          9,
+          119,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          106,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          25
+        ]
+      ],
+      "classification_report": {
+        "Stand": {
+          "precision": 0.9529411764705882,
+          "recall": 0.8772563176895307,
+          "f1-score": 0.9135338345864662,
+          "support": 277.0
+        },
+        "Walk": {
+          "precision": 0.8040540540540541,
+          "recall": 0.9296875,
+          "f1-score": 0.8623188405797102,
+          "support": 128.0
+        },
+        "Sit": {
+          "precision": 0.9464285714285714,
+          "recall": 0.9724770642201835,
+          "f1-score": 0.9592760180995475,
+          "support": 109.0
+        },
+        "Lie": {
+          "precision": 1.0,
+          "recall": 0.9615384615384616,
+          "f1-score": 0.9803921568627451,
+          "support": 26.0
+        },
+        "accuracy": 0.912962962962963,
+        "macro avg": {
+          "precision": 0.9258559504883035,
+          "recall": 0.935239835862044,
+          "f1-score": 0.9288802125321173,
+          "support": 540.0
+        },
+        "weighted avg": {
+          "precision": 0.9186006279388631,
+          "recall": 0.912962962962963,
+          "f1-score": 0.9138462330109928,
+          "support": 540.0
+        }
+      }
+    }
+  ],
+  "missing_data_experiment": {
+    "model": "Random Forest (50 trees)",
+    "baseline_accuracy": 0.8944,
+    "baseline_macro_f1": 0.9139,
+    "note": "Simulated MCAR dropouts do not represent correlated hardware burst failures; natural missingness is already present in baseline.",
+    "trials": [
+      {
+        "missing_pct": 5.0,
+        "strategy": "Mean Imputation",
+        "accuracy": 0.8944,
+        "macro_f1": 0.9049,
+        "accuracy_diff": 0.0,
+        "macro_f1_diff": -0.009
+      },
+      {
+        "missing_pct": 5.0,
+        "strategy": "Median Imputation",
+        "accuracy": 0.8944,
+        "macro_f1": 0.9045,
+        "accuracy_diff": 0.0,
+        "macro_f1_diff": -0.0094
+      },
+      {
+        "missing_pct": 10.0,
+        "strategy": "Mean Imputation",
+        "accuracy": 0.9,
+        "macro_f1": 0.9089,
+        "accuracy_diff": 0.0056,
+        "macro_f1_diff": -0.005
+      },
+      {
+        "missing_pct": 10.0,
+        "strategy": "Median Imputation",
+        "accuracy": 0.8944,
+        "macro_f1": 0.8991,
+        "accuracy_diff": 0.0,
+        "macro_f1_diff": -0.0148
+      },
+      {
+        "missing_pct": 20.0,
+        "strategy": "Mean Imputation",
+        "accuracy": 0.9,
+        "macro_f1": 0.9079,
+        "accuracy_diff": 0.0056,
+        "macro_f1_diff": -0.006
+      },
+      {
+        "missing_pct": 20.0,
+        "strategy": "Median Imputation",
+        "accuracy": 0.9056,
+        "macro_f1": 0.9072,
+        "accuracy_diff": 0.0112,
+        "macro_f1_diff": -0.0067
+      }
+    ]
+  }
+}
